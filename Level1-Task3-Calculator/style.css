@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #111827, #312e81);
+}
+
+
+/* Calculator */
+
+.calculator {
+    width: 360px;
+
+    padding: 25px;
+
+    background: #1f2937;
+
+    border-radius: 25px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+
+/* Heading */
+
+.calculator h1 {
+    text-align: center;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-size: 28px;
+}
+
+
+/* Display */
+
+.display {
+    width: 100%;
+
+    height: 80px;
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #111827;
+
+    color: white;
+
+    font-size: 32px;
+
+    text-align: right;
+
+    outline: none;
+}
+
+
+/* Buttons Grid */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+
+/* All Buttons */
+
+button {
+    height: 60px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background: #374151;
+
+    color: white;
+
+    transition: 0.2s;
+}
+
+
+/* Hover Effect */
+
+button:hover {
+    transform: translateY(-2px);
+
+    background: #4b5563;
+}
+
+
+/* Operator Buttons */
+
+.operator {
+    background: #6366f1;
+}
+
+.operator:hover {
+    background: #818cf8;
+}
+
+
+/* Clear Button */
+
+.clear {
+    background: #dc2626;
+}
+
+.clear:hover {
+    background: #ef4444;
+}
+
+
+/* Equal Button */
+
+.equals {
+    background: #16a34a;
+}
+
+.equals:hover {
+    background: #22c55e;
+}
+
+
+/* Zero Button */
+
+.zero {
+    grid-column: span 2;
+}
+
+
+/* Mobile */
+
+@media (max-width: 450px) {
+
+    .calculator {
+        width: 90%;
+        padding: 20px;
+    }
+
+    button {
+        height: 55px;
+    }
+
+    .display {
+        font-size: 26px;
+    }
+}
